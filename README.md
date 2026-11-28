@@ -32,7 +32,7 @@ Browse the [icons folder](icons/) and download any SVG file you need.
 
 Use an icon directly in your HTML:
 
-<img src="path/to/icon.svg" alt="Icon description" width="24" height="24">
+```<img src="path/to/icon.svg" alt="Icon description" width="24" height="24">```
 
 ### Design tools
 
