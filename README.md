@@ -22,6 +22,22 @@ Visit the official website to browse the complete collection and download the ic
 
 **Website:** [256ICONS](https://256icons.netlify.app)
 
+## Usage
+
+### Download
+
+Browse the [icons folder](icons/) and download any SVG file you need.
+
+### HTML
+
+Use an icon directly in your HTML:
+
+<img src="path/to/icon.svg" alt="Icon description" width="24" height="24">
+
+### Design tools
+
+SVG files can also be imported into tools such as Figma, Illustrator and other vector editors.
+
 ## License
 
 Released under the **CC0 1.0 Universal** license.
