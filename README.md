@@ -5,8 +5,8 @@
 
 256ICONS is an independent icon library designed to provide a clean, consistent and practical set of icons for designers and developers.
 
-![256ICONS Preview](assets/preview.png)
 ## Preview
+![256ICONS Preview](assets/preview.png)
 
 ## Features
 
