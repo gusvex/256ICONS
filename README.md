@@ -3,7 +3,7 @@
 
 **A collection of 256 free SVG icons.**
 
-256ICONS is an independent icon library designed to provide a clean, consistent and practical set of icons for designers and developers. [Website](Website)
+256ICONS is an independent icon library designed to provide a clean, consistent and practical set of icons for designers and developers. [Website](https://256icons.netlify.app/)
 
 ## Preview
 ![256ICONS Preview](assets/preview.png)
