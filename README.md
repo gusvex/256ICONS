@@ -17,7 +17,7 @@
 - Free for personal and commercial use
 - No attribution required
 
-###### Explore the collection
+# Explore the collection
 
 Visit the official website to browse the complete collection and download the icons.
 
