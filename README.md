@@ -3,11 +3,17 @@
 
 **A collection of 256 free SVG icons.**
 
-256ICONS is an independent icon library designed to provide a clean, consistent and practical set of icons for designers and developers.
+256ICONS is an independent icon library designed to provide a clean, consistent and practical set of icons for designers and developers. [Website](Website)
 
 ## Preview
 ![256ICONS Preview](assets/preview.png)
 ![256ICONS Preview 2](assets/preview2.png)
+
+# Explore the collection
+
+Visit the official website to browse the complete collection and download the icons.
+
+**Website:** [256ICONS](https://256icons.netlify.app)
 
 ## Features
 
@@ -16,12 +22,6 @@
 - Scalable vector graphics
 - Free for personal and commercial use
 - No attribution required
-
-# Explore the collection
-
-Visit the official website to browse the complete collection and download the icons.
-
-**Website:** [256ICONS](https://256icons.netlify.app)
 
 ## Usage
 
