@@ -33,7 +33,9 @@ Browse the [icons folder](icons/) and download any SVG file you need.
 Use an icon directly in your HTML:
 
 ```<img src="path/to/icon.svg" alt="Icon description" width="24" height="24">```
+### Support
 
+You can support me on Ko-fi: [Ko-fi](https://ko-fi.com/gustavooo)
 ### Design tools
 
 SVG files can also be imported into tools such as Figma, Illustrator and other vector editors.
