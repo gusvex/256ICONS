@@ -7,6 +7,7 @@
 
 ## Preview
 ![256ICONS Preview](assets/preview.png)
+![256ICONS Preview 2](assets/preview2.png)
 
 ## Features
 
