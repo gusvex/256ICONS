@@ -7,7 +7,9 @@
 
 ## Preview
 ![256ICONS Preview](assets/preview.png)
-
+![256ICONS Preview](assets/preview1.png)
+![256ICONS Preview](assets/preview3.png)
+![256ICONS Preview](assets/preview4.png)
 # Explore the collection
 
 Visit the official website to browse the complete collection and download the icons.
