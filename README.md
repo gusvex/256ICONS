@@ -7,7 +7,6 @@
 
 ## Preview
 ![256ICONS Preview](assets/preview.png)
-![256ICONS Preview](assets/preview1.png)
 ![256ICONS Preview](assets/preview2.png)
 ![256ICONS Preview](assets/preview3.png)
 # Explore the collection
